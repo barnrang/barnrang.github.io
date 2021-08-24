@@ -1,6 +1,0 @@
-I"�<p>Deep learning 3 Linear classifier
-สำหรับบทที่แล้วเราได้ศึกษาเกี่ยวกับ kNN -classifier ที่ไม่ค่อยจะแม่นยำนัก และที่สำคัญคือ ยิ่ง training data เพิ่มมากขึ้น เวลาที่ใช้ในการประเมินก็ยิ่งเพิ่มมากขึ้นเช่นกันซึ่งก็ไม่ใช่เรื่องดีสำหรับโจทย์ปัญหาที่ต้องใช้ข้อมูลเยอะๆ ซึ่งต่อไปเราจะเสนอ classification ที่ใช้เวลาคงที่ไม่ขึ้นกับจำนวน training data
-<!--more--></p>
-<h3 id="idea">Idea</h3>
-<p><img src="http://localhost:4000/assets/images/SVMEX.jpg" alt="SVNExample" /></p>
-:ET
