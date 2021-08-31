@@ -5,6 +5,7 @@ author:
   - name: Napat Thumwanit
 categories:
   - review
+  - Thai
 output:
   distill::distill_article:
     self_contained: false

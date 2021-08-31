@@ -1,0 +1,15 @@
+X:1
+T:Ongaku Yameta
+M:4/4
+Q:1/4=125
+L:1/8
+%%flatbeams 1
+%%percmap ^g Closed-Hi-Hat x
+%%percmap _g Open-Hi-Hat x
+%%percmap F Bass-Drum-1
+%%percmap c Acoustic-Snare
+%%percmap _D Pedal-Hi-Hat x
+%%percmap _a Crash-Cymbal-1 x
+K:C clef=perc
+V:ALL stem=up
+|:[_aF]^g [cF]^g/2c/2F/2c/2^g[cF]^g/^g/| F^g[cF]^g/2^g/2[F^g]/2^g/2^g[cF](3^g/^g/^g/:|

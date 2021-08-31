@@ -1,0 +1,14 @@
+X:1
+T:PornHub Theme
+M:4/4
+Q:1/4=90
+L:1/8
+%%flatbeams 1
+%%percmap ^g Closed-Hi-Hat x
+%%percmap _g Open-Hi-Hat x
+%%percmap F Bass-Drum-1
+%%percmap c Acoustic-Snare
+%%percmap _D Pedal-Hi-Hat x
+K:C clef=perc
+V:ALL stem=up
+|:[^gF](3^g/2F/2F/2 [^gc][^gF] ^g/2F/2!open!_g[cF^g]^g:|

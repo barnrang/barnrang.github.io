@@ -1,0 +1,36 @@
+---
+title: "Drum Collection"
+description: |
+  Collection of drum phrases I love!
+author:
+  - name: Napat Thumwanit
+    url: {}
+date: 08-31-2021
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+### だから僕は音楽をやめた・Moonlight Yorushika
+```{r echo = FALSE, layout="l-page"}
+
+library(htmltools)
+htmltools::includeHTML("abcdrumnotes/html/ongaku_yameta.html")
+```
+
+### คนที่ถูกรัก Bodyslam
+```{r echo = FALSE, layout="l-page"}
+
+library(htmltools)
+htmltools::includeHTML("abcdrumnotes/html/kontitookrak.html")
+```
+
+### PornHub Theme
+```{r echo = FALSE, layout="l-page"}
+
+library(htmltools)
+htmltools::includeHTML("abcdrumnotes/html/pornhub.html")
+```
+
+
+

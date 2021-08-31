@@ -1,5 +1,83 @@
 [
   {
+    "path": "posts/2021-08-31-acnh-autodraw/",
+    "title": "ACNH autodraw",
+    "description": "Want your picture in the ACNH? Let's hack switch with Raspberry Pi!",
+    "author": [
+      {
+        "name": "Napat Thumwanit",
+        "url": {}
+      }
+    ],
+    "date": "2021-08-31",
+    "categories": [
+      "Entertainment",
+      "Tech",
+      "English"
+    ],
+    "contents": "\nWhat is it?\nIn Animal Crossing: New Horizon, we can draw a 32x32 canvas so you can use the design to paste on the floor, shirt or many things in the game!Here, we develop a system to directly convert image to an Nintendo switch input signal to control the painting automatically.\nTo shoot the signal to our switch, we use Raspi 3b, and ATMega32U4 Micro-controller. Here is our final result (a drawing of titech-chan and Rin-chan)\n\n\n\nFigure 1: Rin-chan and Titech-chan drawn in ACNH\n\n\n\nPrinciple\nReduce the colors\nAn unfortunate constraint in the game is a canvas can conain only 16 colors. Therefore, the first step if to reduce the number of from the original image using k-mean algorithm.\nFinding the nearest color in the game\nThe color that one can choose in the game is based on HSV-format. One can customize using HSV scale the game given which we convert them linearly to map with the colors we extracted from the previous step.\nDraw time\nFrom this point, we just throw signals to the switch to control the paint interface!\n\n\n\n",
+    "preview": {},
+    "last_modified": "2021-08-31T21:45:01+09:00",
+    "input_file": {}
+  },
+  {
+    "path": "posts/2021-08-31-drum-collection/",
+    "title": "Drum Collection",
+    "description": "Collection of drum phrases I love!",
+    "author": [
+      {
+        "name": "Napat Thumwanit",
+        "url": {}
+      }
+    ],
+    "date": "2021-08-31",
+    "categories": [],
+    "contents": "\nだから僕は音楽をやめた・Moonlight Yorushika\n\n\n\n\n    \n    \n    \n  \n\n\n    //var abc = `X: 1\\nM: 4/4\\nL: 1/4\\nU:n=!style=x!\\nK:perc\\n%%percmap\\nV:ALL stem=up\\n!open!n^g !open!n^g ng ng`;\n\n    var abc_ongaku_yameta = `X:1\\nT:Ongaku Yameta\\nM:4/4\\nQ:1/4=125\\nL:1/8\\n%%flatbeams 1\\n%%percmap ^g Closed-Hi-Hat x\\n%%percmap _g Open-Hi-Hat x\\n%%percmap F Bass-Drum-1\\n%%percmap c Acoustic-Snare\\n%%percmap _D Pedal-Hi-Hat x\\n%%percmap _a Crash-Cymbal-1 x\\nK:C clef=perc\\nV:ALL stem=up\\n|:[_aF]^g [cF]^g/2c/2F/2c/2^g[cF]^g/^g/| F^g[cF]^g/2^g/2[F^g]/2^g/2^g[cF](3^g/^g/^g/:|\\n`;\n    \n    function load_ongaku_yameta() {\n\n        var CursorControl = function() {\n            this.beatSubdivisions = 2;\n            this.onStart = function() {\n                console.log(\"The tune has started playing.\");\n            }\n            this.onFinished = function() {\n                console.log(\"The tune has stopped playing.\");\n            }\n            this.onBeat = function(beatNumber) {\n                console.log(\"Beat \" + beatNumber + \" is happening.\");\n            }\n            this.onEvent = function(event) {\n                console.log(\"An event is happening\", event);\n            }\n        }\n        var cursorControl = new CursorControl();\n\n        var abcOptions = { add_classes: true };\n        var audioParams = { chordsOff: true };\n\n        if (ABCJS.synth.supportsAudio()) {\n            var synthControl = new ABCJS.synth.SynthController();\n            synthControl.load(\"#audio_ongaku_yameta\", \n                cursorControl, \n                {\n                    displayLoop: true, \n                    displayRestart: true, \n                    displayPlay: true, \n                    displayProgress: true, \n                    displayWarp: true\n                }\n            );\n\n            var visualObj = ABCJS.renderAbc(\"paper_ongaku_yameta\", \n                abc_ongaku_yameta, abcOptions);\n\n            console.log(\"ongaku_yameta\")\n\n            var createSynth = new ABCJS.synth.CreateSynth();\n            createSynth.init({ visualObj: visualObj[0] }).then(function () {\n                synthControl.setTune(visualObj[0], false, audioParams).then(function () {\n                    console.log(\"Audio successfully loaded.\")\n                }).catch(function (error) {\n                    console.warn(\"Audio problem:\", error);\n                });\n            }).catch(function (error) {\n                console.warn(\"Audio problem:\", error);\n            });\n        } else {\n            document.querySelector(\"#audio\").innerHTML = \n                \"Audio is not supported in this browser.\";\n            }\n    }\n\n    load_ongaku_yameta()\n\n\nคนที่ถูกรัก Bodyslam\n\n\n\n\n    \n    \n    \n  \n\n\n    //var abc = `X: 1\\nM: 4/4\\nL: 1/4\\nU:n=!style=x!\\nK:perc\\n%%percmap\\nV:ALL stem=up\\n!open!n^g !open!n^g ng ng`;\n\n    var abc_kontitookrak = `X:1\\nT:คนที่ถูกรัก\\nM:4/4\\nQ:1/4=94\\nL:1/8\\n%%flatbeams 1\\n%%percmap ^g Closed-Hi-Hat x\\n%%percmap _g Open-Hi-Hat x\\n%%percmap F Bass-Drum-1\\n%%percmap c Acoustic-Snare\\n%%percmap _D Pedal-Hi-Hat x\\n%%percmap _a Crash-Cymbal-1 x\\nK:C clef=perc\\nV:ALL stem=up\\n|:[F^g]/F/^g/F/[c^g]/F/^g^g^g/F//F//[c^g]/F/^g | [F!open!_g][F!open!_g][c^g]/F/^g^g^g/F//F//[c^g]/F/^g:|\\n`;\n    \n    function load_kontitookrak() {\n\n        var CursorControl = function() {\n            this.beatSubdivisions = 2;\n            this.onStart = function() {\n                console.log(\"The tune has started playing.\");\n            }\n            this.onFinished = function() {\n                console.log(\"The tune has stopped playing.\");\n            }\n            this.onBeat = function(beatNumber) {\n                console.log(\"Beat \" + beatNumber + \" is happening.\");\n            }\n            this.onEvent = function(event) {\n                console.log(\"An event is happening\", event);\n            }\n        }\n        var cursorControl = new CursorControl();\n\n        var abcOptions = { add_classes: true };\n        var audioParams = { chordsOff: true };\n\n        if (ABCJS.synth.supportsAudio()) {\n            var synthControl = new ABCJS.synth.SynthController();\n            synthControl.load(\"#audio_kontitookrak\", \n                cursorControl, \n                {\n                    displayLoop: true, \n                    displayRestart: true, \n                    displayPlay: true, \n                    displayProgress: true, \n                    displayWarp: true\n                }\n            );\n\n            var visualObj = ABCJS.renderAbc(\"paper_kontitookrak\", \n                abc_kontitookrak, abcOptions);\n\n            console.log(\"kontitookrak\")\n\n            var createSynth = new ABCJS.synth.CreateSynth();\n            createSynth.init({ visualObj: visualObj[0] }).then(function () {\n                synthControl.setTune(visualObj[0], false, audioParams).then(function () {\n                    console.log(\"Audio successfully loaded.\")\n                }).catch(function (error) {\n                    console.warn(\"Audio problem:\", error);\n                });\n            }).catch(function (error) {\n                console.warn(\"Audio problem:\", error);\n            });\n        } else {\n            document.querySelector(\"#audio\").innerHTML = \n                \"Audio is not supported in this browser.\";\n            }\n    }\n\n    load_kontitookrak()\n\n\nPornHub Theme\n\n\n\n\n    \n    \n    \n  \n\n\n    //var abc = `X: 1\\nM: 4/4\\nL: 1/4\\nU:n=!style=x!\\nK:perc\\n%%percmap\\nV:ALL stem=up\\n!open!n^g !open!n^g ng ng`;\n\n    var abc_pornhub = `X:1\\nT:PornHub Theme\\nM:4/4\\nQ:1/4=90\\nL:1/8\\n%%flatbeams 1\\n%%percmap ^g Closed-Hi-Hat x\\n%%percmap _g Open-Hi-Hat x\\n%%percmap F Bass-Drum-1\\n%%percmap c Acoustic-Snare\\n%%percmap _D Pedal-Hi-Hat x\\nK:C clef=perc\\nV:ALL stem=up\\n|:[^gF](3^g/2F/2F/2 [^gc][^gF] ^g/2F/2!open!_g[cF^g]^g:|`;\n    \n    function load_pornhub() {\n\n        var CursorControl = function() {\n            this.beatSubdivisions = 2;\n            this.onStart = function() {\n                console.log(\"The tune has started playing.\");\n            }\n            this.onFinished = function() {\n                console.log(\"The tune has stopped playing.\");\n            }\n            this.onBeat = function(beatNumber) {\n                console.log(\"Beat \" + beatNumber + \" is happening.\");\n            }\n            this.onEvent = function(event) {\n                console.log(\"An event is happening\", event);\n            }\n        }\n        var cursorControl = new CursorControl();\n\n        var abcOptions = { add_classes: true };\n        var audioParams = { chordsOff: true };\n\n        if (ABCJS.synth.supportsAudio()) {\n            var synthControl = new ABCJS.synth.SynthController();\n            synthControl.load(\"#audio_pornhub\", \n                cursorControl, \n                {\n                    displayLoop: true, \n                    displayRestart: true, \n                    displayPlay: true, \n                    displayProgress: true, \n                    displayWarp: true\n                }\n            );\n\n            var visualObj = ABCJS.renderAbc(\"paper_pornhub\", \n                abc_pornhub, abcOptions);\n\n            console.log(\"pornhub\")\n\n            var createSynth = new ABCJS.synth.CreateSynth();\n            createSynth.init({ visualObj: visualObj[0] }).then(function () {\n                synthControl.setTune(visualObj[0], false, audioParams).then(function () {\n                    console.log(\"Audio successfully loaded.\")\n                }).catch(function (error) {\n                    console.warn(\"Audio problem:\", error);\n                });\n            }).catch(function (error) {\n                console.warn(\"Audio problem:\", error);\n            });\n        } else {\n            document.querySelector(\"#audio\").innerHTML = \n                \"Audio is not supported in this browser.\";\n            }\n    }\n\n    load_pornhub()\n\n\n\n\n\n",
+    "preview": {},
+    "last_modified": "2021-09-01T04:37:29+09:00",
+    "input_file": "drum-collection.knit.md"
+  },
+  {
+    "path": "posts/2021-08-31-python-lecture-pygame-install/",
+    "title": "Python Lecture: Pygame Install",
+    "description": "ติดตั้ง Pygame เพื่อสร้าง Fappy Bird",
+    "author": [
+      {
+        "name": "Napat Thumwanit",
+        "url": {}
+      }
+    ],
+    "date": "2020-06-07",
+    "categories": [
+      "lecture",
+      "Thai"
+    ],
+    "contents": "\nInstall Python and Environment\nสำหรับใน lecture 3 เราจะทำการสร้างเกมซึ่งจำเป็นต้องใช้คอมพิวเตอร์ของตัวเองในการรันโปรแกรม ดังนั้นก่อนที่จะเริ่มคาบก็อยากให้ทุกคนทำการติดตั้ง python 3.6 หรือใหม่กว่านั้นลงเครื่อง เพื่อความสะดวก เราจะให้ทุกคนติดตั้ง miniconda ซึ่งเป็น python ที่มาด้วย library เพื่อการทำวิเคราะห์ข้อมูลทางวิทยาศาสตร์หรือคณิตศาสตร์มากมายรวมไว้ด้วยกัน หากเคยติดตั้ง python แล้วหรือรู้วิธีการก็ให้ข้ามไปติดตั้ง pygame ได้เลย\nติดตั้ง Python ลง Windows\nติดตั้ง Python ลง Mac\nติดตั้ง library pygame\nลองรันโปรแกรม\nสำหรับ program ที่ใช้ในการเขียนโค้ดก็สามารถเลือกใช้ได้ตามใจชอบ แต่หากยังไม่มีอันที่ชอบก็อยากให้ลองโหลด pycharm มาใช้กันดูครับ\nติดตั้ง editor pycharm\nติดตั้ง Python ลง Windows\nก่อนอื่นเลยก็เข้า https://docs.conda.io/en/latest/miniconda.html  เพื่อไปติดตั้ง miniconda ให้เลือก version 3.6 ขึ้นไป เวอร์ชั่น 64 bit (ส่วนใหญ่สมัยนี้ก็คอม 64 bit กันแล้ว หากไม่มั่นใจให้ right click ที่ This PC -> Properties แล้วเช็คตรงช่อง System type)\nโหลดเสร็จกดติ้ดตั้งตามปกติได้เลย ให้ติดตั้งแบบ all users (หรือเอาจริงๆ ยังไงก็ได้) ตำแหน่งที่ลงก็ตรงไหนก็ได้ แนะนำให้ลงใน C:/ หากถึงขั้นตอนที่อยู่ในรูปข้างล่างนี้ ให้ติ๊กช่องทั้งสอง\n\n\n\nFigure 1: Python command line\n\n\n\nเปิด command prompt (search ช่องล่างซ้ายว่า cmd) แล้วลองพิมพ์ python แล้วกด enter มันจะขึ้นหน้าต่างต่อไปนี้ ให้พิมพ์ exit() กด enter เพื่อให้กลับมาที่เดิม\nลองรัน conda list ต่อเพื่อเช็คว่า miniconda ของเราทำงานตามที่คิดไว้หรือไม่\n\n\n\nFigure 2: Python command line\n\n\n\nติดตั้ง Python ลง Mac\nก่อนอื่นเลยก็เข้า https://docs.conda.io/en/latest/miniconda.html  เพื่อไปติดตั้ง miniconda ให้เลือก version 3.6 ขึ้นไปที่เขียนว่า 64-bit pkg\ndouble click ที่ไฟล์ที่โหลดมา ติดตั้งตามขั้นตอนได้เลย หากเจอ pycharmIDE ก็ขอแนะนำให้ลงด้วย ค่อนข้างดี\nเปิด terminal แล้วลองรัน which conda ค่าที่โชว์ควรจะเป็นตำแหน่งของไฟล์\n$>which conda\n(ตัวอย่าง) /Users/barnrang/miniconda3/bin/conda\nหากไม่สำเร็จก็จะตอบกลับมาอย่างนี้\n$>which conda\nconda not found\nหากขั้นตอนที่ 3 รันสำเร็จ ให้ดำเนินการต่อโดยการรันคำสั่งต่อไปนี้ทีละบรรทัด (เผื่อเกิด error)\n$>dirname `which conda` | awk '{print \"export PATH=\\\"\"$1\":$PATH\\\"\"}' >> ~/.zshrc\n$>source ~/.zshrc\nลองรัน python ควรจะขึ้นหน้าต่างเช่นนี้ ตรงที่ขีดเส้นใต้ควรมีคำว่า Anaconda ขึ้นมา\n\n\n\nFigure 3: ตัวอย่างหน้าตาโปรแกรม\n\n\n\nกด Ctrl+d เพื่อออกจาก python\nติดตั้ง library pygame\nสำหรับ window\nเปิด command prompt แล้วรัน pip install pygame\nสำหรับ mac\nเปิด terminal แล้วรัน pip install pygame\nลองรันโปรแกรม\nดาวน์โหลดเกมจาก link ต่อไปนี้ https://drive.google.com/file/d/18whhAvsc1bnNpf9KR_zSqQGwI8dRujoW/view?usp=sharing แล้วแตกไฟล์ในโฟลเดอร์ที่ต้องการ จะเห็นโฟลเดอร์ชื่อ fappy-bird\nเปิด command prompt(win)/terminal(mac) ใช้ cd <folder-name> เพื่อย้ายไปยังตำแหน่งโฟลเดอร์ fappy-brid จากนั้นให้ลองรัน python main.py หากรันสำเร็จจะขึ้นหน้าต่างดำๆ ซึ่งให้ลองกด space ค้างไว้แล้วมั้นจะขึ้นข้อความ\nKey space is being pressed\n\n\n\nFigure 4: ตัวอย่างหน้าตาโปรแกรม\n\n\n\nติดตั้ง pycharm\nเข้าไอ้นี่  https://www.jetbrains.com/pycharm/download/#section=windows  แล้วกด Community Edition. ติดตั้งไม่ยาก\n\n\n\n",
+    "preview": "posts/2021-08-31-python-lecture-pygame-install/image/game-lecture.png",
+    "last_modified": "2021-08-31T21:16:35+09:00",
+    "input_file": {}
+  },
+  {
+    "path": "posts/2021-08-31-python-lecture/",
+    "title": "Python Lecture",
+    "description": "คอร์ส python แบบขำๆ",
+    "author": [
+      {
+        "name": "Napat Thumwanit",
+        "url": {}
+      }
+    ],
+    "date": "2020-05-21",
+    "categories": [
+      "lecture",
+      "Thai"
+    ],
+    "contents": "\nLecture 1\nPython ขั้นพื้นฐาน\nโค้ดการเรียนการสอน: Google Colab\nโค้ดการเรียนการสอน: Google Colab เพิ่มคำตอบในคาบ\nเฉลยแบบฝึกหัด: Google Colab พร้อมคำตอบ \nสไลด์: slide\nโค้ดเกม (หากอยากลองอ่าน): Github\nLecture 2\nPython ขั้นพื้นฐาน 2\nโค้ดการเรียนการสอน: Google Colab\nbideo: lecture 2\nLecture 3\nPython เขียน Game flappy bird\nการติดตั้ง python พร้อมกับ pygame ลงเครื่อง: แนวทางการติดตั้ง\nโค้ดเกมสมบูรณ์(spoiler):  here \nbideo: lecture 3\nLecture 4\nPython numpy, matplotlib, pandas เส้นทางสู่การเป็น data science lololol!!!!\nโค้ดการเรียนการสอน: Google Colab\nTitanic Dataset: https://www.kaggle.com/c/titanic\n\n\n\n",
+    "preview": {},
+    "last_modified": "2021-08-31T14:39:37+09:00",
+    "input_file": {}
+  },
+  {
     "path": "posts/2021-08-31-testrmd/",
     "title": "ท่านทั้งหลายจงมาดูชีวิตเณร (ของผม)",
     "description": "บันทึกการบวชจากประสบการณ์จริง",

@@ -62,6 +62,6 @@ Here are my...
 - Omniglot shooting game!
     <a href="posts/omniglot_game/index.html">[blog]</a> <a href="https://github.com/barnrang/omniglot-game">[code]</a> <a>[demo (coming soon...)]</a>
 
--  Animal Crossing: New Horizon (どうぶつの森) auto-draw! <a href="posts/ACNH_drawing/index.html">[blog]</a> <a href="https://github.com/barnrang/ACHN-autodraw">[code]</a>
+-  Animal Crossing: New Horizon (どうぶつの森) auto-draw! <a href="posts/2021-08-31-acnh-autodraw/index.html">[blog]</a> <a href="https://github.com/barnrang/ACHN-autodraw">[code]</a>
             
 
