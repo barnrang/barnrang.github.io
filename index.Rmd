@@ -22,7 +22,7 @@ As you can see in Figure \@ref(fig:profile), hiking and outdoor stuff is part of
 
 ## Education
 ### Masters, 2020~ The University of Tokyo
-Laboratory: [Akiko Aizawa](https://www-al.nii.ac.jp/) - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on (Amazon Mechanical Turk)[https://www.mturk.com/] to collect large-scale dataset
+Laboratory: [Akiko Aizawa](https://www-al.nii.ac.jp/) - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on [Amazon Mechanical Turk](https://www.mturk.com/) to collect large-scale dataset
 
 ### Undergraduate, 2016~2020 Tokyo Institute of Technology
 Laboratory: [Yamashita Yukihiko](http://www.ide.titech.ac.jp/~yylab/) - Studying about the effect of noise injection and gradient regularization toward the generalization of the neural network under small number of data.
