@@ -15,6 +15,9 @@ output:
 ---
 
 ### だから僕は音楽をやめた・Moonlight Yorushika
+
+Backbeat with several mixture of 16-th note, 24-th note (sixth-note). Most satisfied phrase throughout the song (actually the whole song is feaking good, tons of ghost notes)
+
 ```{r echo = FALSE, layout="l-page"}
 
 library(htmltools)
@@ -22,6 +25,9 @@ htmltools::includeHTML("abcdrumnotes/html/ongaku_yameta.html")
 ```
 
 ### คนที่ถูกรัก Bodyslam
+
+Double bass of 16-th and 32-nd notes. Pretty classic song and the bass drum really shows up in this. Perhaps, good for practicing my double bass....
+
 ```{r echo = FALSE, layout="l-page"}
 
 library(htmltools)
@@ -29,6 +35,9 @@ htmltools::includeHTML("abcdrumnotes/html/kontitookrak.html")
 ```
 
 ### PornHub Theme
+
+Super well-known phrase isn't it?
+
 ```{r echo = FALSE, layout="l-page"}
 
 library(htmltools)
