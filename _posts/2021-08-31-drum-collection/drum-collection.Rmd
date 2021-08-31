@@ -6,6 +6,9 @@ author:
   - name: Napat Thumwanit
     url: {}
 date: 08-31-2021
+categories:
+  - Drum
+  - Entertainment
 output:
   distill::distill_article:
     self_contained: false
