@@ -1,0 +1,67 @@
+---
+title: "Napat's Page"
+site: distill::distill_website
+description: |
+  Breifly about me
+author:
+  - name: Napat Thumwanit 
+    url: https://github.com/barnrang
+    affiliation: The University of Tokyo, Computer Science
+    affiliation_url: https://www.i.u-tokyo.ac.jp/index_e.shtml
+date: "`r Sys.Date()`"
+---
+
+## About Me
+A student who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.
+
+```{r profile, out.width='0.33%', fig.show='hold', fig.cap="Me, a boar hunter.", out.extra="class=external", echo=FALSE}
+knitr::include_graphics("images/profile.jpeg")
+```
+
+As you can see in Figure \@ref(fig:profile), hiking and outdoor stuff is part of my life (Let's go).
+
+## Education
+### Masters, 2020~ The University of Tokyo
+Laboratory: [Akiko Aizawa](https://www-al.nii.ac.jp/) - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on (Amazon Mechanical Turk)[https://www.mturk.com/] to collect large-scale dataset
+
+### Undergraduate, 2016~2020 Tokyo Institute of Technology
+Laboratory: [Yamashita Yukihiko](http://www.ide.titech.ac.jp/~yylab/) - Studying about the effect of noise injection and gradient regularization toward the generalization of the neural network under small number of data.
+
+## Work experience
+### Thai Students' Association in Japan under the Royal Patronage ([TSAJ](https://tsaj.org)) 2020 - 2021
+- Head of Information Technology Division
+- Server, website management and development
+- Web-app development for Thai students financial support management in Japan during Covid 19. (Supported by MUFG)
+
+### [Liaro Inc.](https://liaro.ai/) 2018 - Now
+- Machine Learning Engineer, Part-time
+- Using deep learning and machine learning to approach clients' problem such as image-based recommendation system, product stock prediction, social network analysis.
+
+## Publication
+- Characterization and Enumeration of Good Punctured Polynomials over Finite Fields *International Journal of Mathematics and Mathematical Sciences, 2016* [[paper]](https://www.hindawi.com/journals/ijmms/2016/6093219/)
+- Study of Noise Injection and Gradient Regularization Toward Better Generalization *Bachelor Thesis, 2020* [[paper]](https://github.com/barnrang/Tokyo-tech-Exp/blob/master/Grad_norm/B4_thesis.pdf)
+- Trainable Discrete Feature Embeddings for Variational Quantum Classifier, *IEEE QCE21 Poster, 2021*, *IBM-Q Machine Learning Team Seminar 2021/7/12* [[paper]](https://arxiv.org/abs/2106.09415) [[code]](https://github.com/barnrang/Trainable-Embedding-QML)
+- Embracing Ambiguity: Shifting the Training Target of NLI Models, *ACL-IJCNLP, 2021* [[paper]](https://aclanthology.org/2021.acl-short.109/) [[code]](https://github.com/mariomeissner/AmbiNLI)
+            
+
+## Competitions
+Here are my...
+- Kaggle: https://www.kaggle.com/barnrang
+- Signate: https://signate.jp/profile
+
+### Competition records
+
+- <a href="https://www.kaggle.com/c/ashrae-energy-prediction" target="_blank">Kaggle competition “ASHRAE - Great Energy Predictor III”</a>: Bronze Medal 🥉
+- <a href="https://signate.jp/competitions/281" target="_blank">Signate Student Cup (2020)</a>: 10th place, Gold Medal 🥇
+- <a href="https://signate.jp/competitions/411" target="_blank">Signate Internship Competition (2020)</a>: 25th place, Silver Medal 🥈
+- <a href="https://code.asiatojapan.com/" target="_blank">Code to Japan December 2020, AI competition</a>: 13th place
+- <a href="https://careers.shopee.sg/codeleague/" target="_blank">Shopee Code League 2021</a>: student category top 30 
+
+
+## Fun stuff
+- Omniglot shooting game!
+    <a href="posts/omniglot_game/index.html">[blog]</a> <a href="https://github.com/barnrang/omniglot-game">[code]</a> <a>[demo (coming soon...)]</a>
+
+-  Animal Crossing: New Horizon (どうぶつの森) auto-draw! <a href="posts/ACNH_drawing/index.html">[blog]</a> <a href="https://github.com/barnrang/ACHN-autodraw">[code]</a>
+            
+

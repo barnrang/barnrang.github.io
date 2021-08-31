@@ -1,0 +1,48 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this blog",
+      "description": "Some additional details about the blog",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2021-08-31T12:48:47+09:00"
+    },
+    {
+      "path": "article.html",
+      "title": "Untitled",
+      "description": "A new article created using the Distill format.\n",
+      "author": [
+        {
+          "name": "Nora Jones",
+          "url": "https://example.com/norajones"
+        }
+      ],
+      "date": "`r Sys.Date()`",
+      "contents": "\nDistill is a publication format for scientific and technical writing, native to the web.\nLearn more about using Distill for R Markdown at https://rstudio.github.io/distill.\n\n\n\n",
+      "last_modified": "2021-08-31T12:48:48+09:00"
+    },
+    {
+      "path": "blogs.html",
+      "title": "Blog's post",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2021-08-31T12:48:49+09:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Napat's Page",
+      "description": "Breifly about me\n",
+      "author": [
+        {
+          "name": "Napat Thumwanit",
+          "url": "https://github.com/barnrang"
+        }
+      ],
+      "date": "`r Sys.Date()`",
+      "contents": "\nAbout Me\nA student who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.\n\n\n\nFigure 1: Me, a boar hunter.\n\n\n\nAs you can see in Figure 1, hiking and outdoor stuff is part of my life (Let’s go).\nEducation\nMasters, 2020~ The University of Tokyo\nLaboratory: Akiko Aizawa - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on (Amazon Mechanical Turk)[https://www.mturk.com/] to collect large-scale dataset\nUndergraduate, 2016~2020 Tokyo Institute of Technology\nLaboratory: Yamashita Yukihiko - Studying about the effect of noise injection and gradient regularization toward the generalization of the neural network under small number of data.\nWork experience\nThai Students’ Association in Japan under the Royal Patronage (TSAJ) 2020 - 2021\nHead of Information Technology Division\nServer, website management and development\nWeb-app development for Thai students financial support management in Japan during Covid 19. (Supported by MUFG)\nLiaro Inc. 2018 - Now\nMachine Learning Engineer, Part-time\nUsing deep learning and machine learning to approach clients’ problem such as image-based recommendation system, product stock prediction, social network analysis.\nPublication\nCharacterization and Enumeration of Good Punctured Polynomials over Finite Fields International Journal of Mathematics and Mathematical Sciences, 2016 [paper]\nStudy of Noise Injection and Gradient Regularization Toward Better Generalization Bachelor Thesis, 2020 [paper]\nTrainable Discrete Feature Embeddings for Variational Quantum Classifier, IEEE QCE21 Poster, 2021, IBM-Q Machine Learning Team Seminar 2021/7/12 [paper] [code]\nEmbracing Ambiguity: Shifting the Training Target of NLI Models, ACL-IJCNLP, 2021 [paper] [code]\nCompetitions\nHere are my… - Kaggle: https://www.kaggle.com/barnrang - Signate: https://signate.jp/profile\nCompetition records\nKaggle competition “ASHRAE - Great Energy Predictor III”: Bronze Medal 🥉\nSignate Student Cup (2020): 10th place, Gold Medal 🥇\nSignate Internship Competition (2020): 25th place, Silver Medal 🥈\nCode to Japan December 2020, AI competition: 13th place\nShopee Code League 2021: student category top 30\nFun stuff\nOmniglot shooting game! [blog] [code] [demo (coming soon…)]\nAnimal Crossing: New Horizon (どうぶつの森) auto-draw! [blog] [code]\n\n\n\n",
+      "last_modified": "2021-08-31T12:48:51+09:00"
+    }
+  ],
+  "collections": ["posts/posts.json"]
+}
