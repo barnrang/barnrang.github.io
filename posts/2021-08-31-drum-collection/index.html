@@ -117,7 +117,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_rmarkdown_metadata-->
   
   <script type="text/json" id="radix-resource-manifest">
-  {"type":"character","attributes":{},"value":["abcdrumnotes/converter.py","abcdrumnotes/html/abcjs-audio.css","abcdrumnotes/html/abcjs-basic-min.js","abcdrumnotes/html/kontitookrak.html","abcdrumnotes/html/ongaku_yameta.html","abcdrumnotes/html/pornhub.html","abcdrumnotes/template.html","abcdrumnotes/txt/kontitookrak.txt","abcdrumnotes/txt/ongaku_yameta.txt","abcdrumnotes/txt/pornhub.txt","abcjs-audio.css","abcjs-basic-min.js","drum-collection_files/anchor-4.2.2/anchor.min.js","drum-collection_files/bowser-1.9.3/bowser.min.js","drum-collection_files/distill-2.2.21/template.v2.js","drum-collection_files/jquery-1.11.3/jquery.min.js","drum-collection_files/popper-2.6.0/popper.min.js","drum-collection_files/tippy-6.2.7/tippy-bundle.umd.min.js","drum-collection_files/tippy-6.2.7/tippy-light-border.css","drum-collection_files/tippy-6.2.7/tippy.css","drum-collection_files/tippy-6.2.7/tippy.umd.min.js","drum-collection_files/webcomponents-2.0.0/webcomponents.js"]}
+  {"type":"character","attributes":{},"value":["abcdrumnotes/converter.py","abcdrumnotes/html/abcjs-audio.css","abcdrumnotes/html/abcjs-basic-min.js","abcdrumnotes/html/kontitookrak.html","abcdrumnotes/html/ongaku_yameta.html","abcdrumnotes/html/pornhub copy.html","abcdrumnotes/html/pornhub.html","abcdrumnotes/template.html","abcdrumnotes/txt/kontitookrak.txt","abcdrumnotes/txt/ongaku_yameta.txt","abcdrumnotes/txt/pornhub.txt","abcjs-audio.css","abcjs-basic-min.js","drum-collection_files/anchor-4.2.2/anchor.min.js","drum-collection_files/bowser-1.9.3/bowser.min.js","drum-collection_files/distill-2.2.21/template.v2.js","drum-collection_files/jquery-1.11.3/jquery.min.js","drum-collection_files/popper-2.6.0/popper.min.js","drum-collection_files/tippy-6.2.7/tippy-bundle.umd.min.js","drum-collection_files/tippy-6.2.7/tippy-light-border.css","drum-collection_files/tippy-6.2.7/tippy.css","drum-collection_files/tippy-6.2.7/tippy.umd.min.js","drum-collection_files/webcomponents-2.0.0/webcomponents.js"]}
   </script>
   <!--radix_placeholder_navigation_in_header-->
 <meta name="distill:offset" content="../.."/>
@@ -2115,10 +2115,16 @@ document.addEventListener('DOMContentLoaded', function() {
   <link rel="stylesheet" href="examples-styles.css"/>
   <link rel="stylesheet" href="abcjs-audio.css"/>
     <script src="./abcjs-basic-min.js" type="text/javascript"></script>
+    <style media="screen" type="text/css">
+        .color {
+            stroke: red;
+            fill: red;
+        }
+      </style>
 </head>
 <body onload="load_ongaku_yameta()">
   <div class="container">
-    <div id="paper_ongaku_yameta"></div>
+    <div id="paper_ongaku_yameta" class="scroll_note"></div>
     <div id="audio_ongaku_yameta"></div>
   </div>
 </body>
@@ -2128,6 +2134,49 @@ document.addEventListener('DOMContentLoaded', function() {
     var abc_ongaku_yameta = `X:1\nT:Ongaku Yameta\nM:4/4\nQ:1/4=125\nL:1/8\n%%flatbeams 1\n%%percmap ^g Closed-Hi-Hat x\n%%percmap _g Open-Hi-Hat x\n%%percmap F Bass-Drum-1\n%%percmap c Acoustic-Snare\n%%percmap _D Pedal-Hi-Hat x\n%%percmap _a Crash-Cymbal-1 x\nK:C clef=perc\nV:ALL stem=up\n|:[_aF]^g [cF]^g/2c/2F/2c/2^g[cF]^g/^g/| F^g[cF]^g/2^g/2[F^g]/2^g/2^g[cF](3^g/^g/^g/:|\n`;
     
     function load_ongaku_yameta() {
+
+        function createCursor() {
+            var svg = document.querySelector("#paper_ongaku_yameta svg");
+            var cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            cursor.setAttribute("class", "abcjs-cursor");
+            cursor.setAttributeNS(null, 'x1', 0);
+            cursor.setAttributeNS(null, 'y1', 0);
+            cursor.setAttributeNS(null, 'x2', 0);
+            cursor.setAttributeNS(null, 'y2', 0);
+            svg.appendChild(cursor);
+            return cursor;
+        }
+
+        var prev_idx = -1
+
+        function beatCallbackMin(position) {
+            console.log(position)
+            var x1, x2, y1, y2;
+            
+            x1 = position.left - 2;
+            x2 = position.left - 2;
+            y1 = position.top;
+            y2 = position.top + position.height;
+            
+            cursor.setAttribute("x1", x1);
+            cursor.setAttribute("x2", x2);
+            cursor.setAttribute("y1", y1);
+            cursor.setAttribute("y2", y2);
+            let i = 0;
+            for (; i < position.elements[0].length; i++){
+                if (position.elements[0][i].attributes["data-index"] != undefined){
+                    break
+                }
+            }
+
+            var index = parseInt(position.elements[0][i].attributes["data-index"].value);
+            notes[index].classList.add("color")
+            if (prev_idx != -1) {
+                notes[prev_idx].classList.remove("color")
+            }
+            prev_idx = index
+
+        }
 
         var CursorControl = function() {
             this.beatSubdivisions = 2;
@@ -2142,6 +2191,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             this.onEvent = function(event) {
                 console.log("An event is happening", event);
+                beatCallbackMin(event)
             }
         }
         var cursorControl = new CursorControl();
@@ -2164,6 +2214,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
             var visualObj = ABCJS.renderAbc("paper_ongaku_yameta", 
                 abc_ongaku_yameta, abcOptions);
+
+            document.getElementById("paper_ongaku_yameta").style['overflow'] = null
+            document.getElementById("paper_ongaku_yameta").style['overflow-x'] = 'auto'
+            document.getElementById("paper_ongaku_yameta").style['overflow-y'] = 'hidden'
+
+            var notes = document.querySelectorAll("#paper_ongaku_yameta .abcjs-note");
+
+            var cursor = createCursor();
 
             console.log("ongaku_yameta")
 
@@ -2201,10 +2259,16 @@ document.addEventListener('DOMContentLoaded', function() {
   <link rel="stylesheet" href="examples-styles.css"/>
   <link rel="stylesheet" href="abcjs-audio.css"/>
     <script src="./abcjs-basic-min.js" type="text/javascript"></script>
+    <style media="screen" type="text/css">
+        .color {
+            stroke: red;
+            fill: red;
+        }
+      </style>
 </head>
 <body onload="load_kontitookrak()">
   <div class="container">
-    <div id="paper_kontitookrak"></div>
+    <div id="paper_kontitookrak" class="scroll_note"></div>
     <div id="audio_kontitookrak"></div>
   </div>
 </body>
@@ -2214,6 +2278,49 @@ document.addEventListener('DOMContentLoaded', function() {
     var abc_kontitookrak = `X:1\nT:คนที่ถูกรัก\nM:4/4\nQ:1/4=94\nL:1/8\n%%flatbeams 1\n%%percmap ^g Closed-Hi-Hat x\n%%percmap _g Open-Hi-Hat x\n%%percmap F Bass-Drum-1\n%%percmap c Acoustic-Snare\n%%percmap _D Pedal-Hi-Hat x\n%%percmap _a Crash-Cymbal-1 x\nK:C clef=perc\nV:ALL stem=up\n|:[F^g]/F/^g/F/[c^g]/F/^g^g^g/F//F//[c^g]/F/^g | [F!open!_g][F!open!_g][c^g]/F/^g^g^g/F//F//[c^g]/F/^g:|\n`;
     
     function load_kontitookrak() {
+
+        function createCursor() {
+            var svg = document.querySelector("#paper_kontitookrak svg");
+            var cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            cursor.setAttribute("class", "abcjs-cursor");
+            cursor.setAttributeNS(null, 'x1', 0);
+            cursor.setAttributeNS(null, 'y1', 0);
+            cursor.setAttributeNS(null, 'x2', 0);
+            cursor.setAttributeNS(null, 'y2', 0);
+            svg.appendChild(cursor);
+            return cursor;
+        }
+
+        var prev_idx = -1
+
+        function beatCallbackMin(position) {
+            console.log(position)
+            var x1, x2, y1, y2;
+            
+            x1 = position.left - 2;
+            x2 = position.left - 2;
+            y1 = position.top;
+            y2 = position.top + position.height;
+            
+            cursor.setAttribute("x1", x1);
+            cursor.setAttribute("x2", x2);
+            cursor.setAttribute("y1", y1);
+            cursor.setAttribute("y2", y2);
+            let i = 0;
+            for (; i < position.elements[0].length; i++){
+                if (position.elements[0][i].attributes["data-index"] != undefined){
+                    break
+                }
+            }
+
+            var index = parseInt(position.elements[0][i].attributes["data-index"].value);
+            notes[index].classList.add("color")
+            if (prev_idx != -1) {
+                notes[prev_idx].classList.remove("color")
+            }
+            prev_idx = index
+
+        }
 
         var CursorControl = function() {
             this.beatSubdivisions = 2;
@@ -2228,6 +2335,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             this.onEvent = function(event) {
                 console.log("An event is happening", event);
+                beatCallbackMin(event)
             }
         }
         var cursorControl = new CursorControl();
@@ -2250,6 +2358,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
             var visualObj = ABCJS.renderAbc("paper_kontitookrak", 
                 abc_kontitookrak, abcOptions);
+
+            document.getElementById("paper_kontitookrak").style['overflow'] = null
+            document.getElementById("paper_kontitookrak").style['overflow-x'] = 'auto'
+            document.getElementById("paper_kontitookrak").style['overflow-y'] = 'hidden'
+
+            var notes = document.querySelectorAll("#paper_kontitookrak .abcjs-note");
+
+            var cursor = createCursor();
 
             console.log("kontitookrak")
 
@@ -2287,10 +2403,16 @@ document.addEventListener('DOMContentLoaded', function() {
   <link rel="stylesheet" href="examples-styles.css"/>
   <link rel="stylesheet" href="abcjs-audio.css"/>
     <script src="./abcjs-basic-min.js" type="text/javascript"></script>
+    <style media="screen" type="text/css">
+        .color {
+            stroke: red;
+            fill: red;
+        }
+      </style>
 </head>
 <body onload="load_pornhub()">
   <div class="container">
-    <div id="paper_pornhub"></div>
+    <div id="paper_pornhub" class="scroll_note"></div>
     <div id="audio_pornhub"></div>
   </div>
 </body>
@@ -2300,6 +2422,49 @@ document.addEventListener('DOMContentLoaded', function() {
     var abc_pornhub = `X:1\nT:PornHub Theme\nM:4/4\nQ:1/4=90\nL:1/8\n%%flatbeams 1\n%%percmap ^g Closed-Hi-Hat x\n%%percmap _g Open-Hi-Hat x\n%%percmap F Bass-Drum-1\n%%percmap c Acoustic-Snare\n%%percmap _D Pedal-Hi-Hat x\nK:C clef=perc\nV:ALL stem=up\n|:[^gF](3^g/2F/2F/2 [^gc][^gF] ^g/2F/2!open!_g[cF^g]^g:|`;
     
     function load_pornhub() {
+
+        function createCursor() {
+            var svg = document.querySelector("#paper_pornhub svg");
+            var cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            cursor.setAttribute("class", "abcjs-cursor");
+            cursor.setAttributeNS(null, 'x1', 0);
+            cursor.setAttributeNS(null, 'y1', 0);
+            cursor.setAttributeNS(null, 'x2', 0);
+            cursor.setAttributeNS(null, 'y2', 0);
+            svg.appendChild(cursor);
+            return cursor;
+        }
+
+        var prev_idx = -1
+
+        function beatCallbackMin(position) {
+            console.log(position)
+            var x1, x2, y1, y2;
+            
+            x1 = position.left - 2;
+            x2 = position.left - 2;
+            y1 = position.top;
+            y2 = position.top + position.height;
+            
+            cursor.setAttribute("x1", x1);
+            cursor.setAttribute("x2", x2);
+            cursor.setAttribute("y1", y1);
+            cursor.setAttribute("y2", y2);
+            let i = 0;
+            for (; i < position.elements[0].length; i++){
+                if (position.elements[0][i].attributes["data-index"] != undefined){
+                    break
+                }
+            }
+
+            var index = parseInt(position.elements[0][i].attributes["data-index"].value);
+            notes[index].classList.add("color")
+            if (prev_idx != -1) {
+                notes[prev_idx].classList.remove("color")
+            }
+            prev_idx = index
+
+        }
 
         var CursorControl = function() {
             this.beatSubdivisions = 2;
@@ -2314,6 +2479,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             this.onEvent = function(event) {
                 console.log("An event is happening", event);
+                beatCallbackMin(event)
             }
         }
         var cursorControl = new CursorControl();
@@ -2336,6 +2502,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
             var visualObj = ABCJS.renderAbc("paper_pornhub", 
                 abc_pornhub, abcOptions);
+
+            document.getElementById("paper_pornhub").style['overflow'] = null
+            document.getElementById("paper_pornhub").style['overflow-x'] = 'auto'
+            document.getElementById("paper_pornhub").style['overflow-y'] = 'hidden'
+
+            var notes = document.querySelectorAll("#paper_pornhub .abcjs-note");
+
+            var cursor = createCursor();
 
             console.log("pornhub")
 

@@ -30,7 +30,6 @@ Double bass of 16-th and 32-nd notes. Pretty classic song and the bass drum real
 
 ```{r echo = FALSE, layout="l-page"}
 
-library(htmltools)
 htmltools::includeHTML("abcdrumnotes/html/kontitookrak.html")
 ```
 
@@ -40,9 +39,9 @@ Super well-known phrase isn't it?
 
 ```{r echo = FALSE, layout="l-page"}
 
-library(htmltools)
 htmltools::includeHTML("abcdrumnotes/html/pornhub.html")
 ```
+
 
 
 
