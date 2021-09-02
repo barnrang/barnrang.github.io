@@ -76,6 +76,16 @@ library(htmltools)
 htmltools::includeHTML("abcdrumnotes/html/ongaku_yameta.html")
 ```
 
+### จันทร์เจ้า (Chan-chao)
+
+This phrase was used almost every part in the song "Junjao" by Slot Machine. Its snare drum gives me a kind of running vibe. Maybe similar to train beat some how (Not exactly though).
+
+```{r echo = FALSE, layout="l-page"}
+
+library(htmltools)
+htmltools::includeHTML("abcdrumnotes/html/junjao.html")
+```
+
 
 
 

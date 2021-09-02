@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.ico" type="image/x-icon"/>
+  <link rel="stylesheet" href="examples-styles.css"/>
+  <link rel="stylesheet" href="abcjs-audio.css"/>
+	<script src="./abcjs-basic-min.js" type="text/javascript"></script>
+    <style media="screen" type="text/css">
+        .color {
+            stroke: red;
+            fill: red;
+        }
+      </style>
+</head>
+<body onload="load_junjao()">
+  <div class="container">
+    <div id="paper_junjao" class="scroll_note"></div>
+    <div id="audio_junjao"></div>
+  </div>
+</body>
+<script type="text/javascript">
+    //var abc = `X: 1\nM: 4/4\nL: 1/4\nU:n=!style=x!\nK:perc\n%%percmap\nV:ALL stem=up\n!open!n^g !open!n^g ng ng`;
+
+    var abc_junjao = `X:1\nT:จันทร์เจ้า\nM:4/4\nQ:1/4=111\nL:1/8\n%%flatbeams 1\n%%percmap ^g Closed-Hi-Hat x\n%%percmap _g Open-Hi-Hat x\n%%percmap F Bass-Drum-1\n%%percmap D Pedal-Hi-Hat x\n%%percmap c Acoustic-Snare\n%%percmap _D Pedal-Hi-Hat x\n%%percmap _a Crash-Cymbal-1 x\nK:C clef=perc\n%%score (T1 T2 T3)\nV:T1 ALL stem=up \nV:T2 ALL step=up\nV:T3 ALL stem=down\n[V:T1] |:_a!open!_g x!open!_g z!open!_g x!open!_g:|\n[V:T2] |:x2 c/c c/ x3/2 c/c x:|\n[V:T3] |:F2F2F2F2:|`;
+    
+    function load_junjao() {
+
+        function createCursor() {
+			var svg = document.querySelector("#paper_junjao svg");
+			var cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+			cursor.setAttribute("class", "abcjs-cursor");
+			cursor.setAttributeNS(null, 'x1', 0);
+			cursor.setAttributeNS(null, 'y1', 0);
+			cursor.setAttributeNS(null, 'x2', 0);
+			cursor.setAttributeNS(null, 'y2', 0);
+			svg.appendChild(cursor);
+			return cursor;
+		}
+
+        var prev_idx = []
+
+        function beatCallbackMin(position) {
+            console.log(position)
+			var x1, x2, y1, y2;
+			
+            x1 = position.left - 2;
+            x2 = position.left - 2;
+            y1 = position.top;
+            y2 = position.top + position.height;
+			
+            cursor.setAttribute("x1", x1);
+            cursor.setAttribute("x2", x2);
+            cursor.setAttribute("y1", y1);
+            cursor.setAttribute("y2", y2);
+
+            for (let idx in prev_idx) {
+                notes[prev_idx[idx]].classList.remove("color")
+            }
+
+            prev_idx = []
+
+            
+            for (id in position.elements) {
+                let positions = position.elements[id]
+                let i = 0;
+                for (; i < positions.length; i++){
+                    if (positions[i].attributes["data-index"] != undefined){
+                        var index = parseInt(positions[i].attributes["data-index"].value);
+                        console.log("INdex: ",index)
+                        notes[index].classList.add("color")
+                        prev_idx.push(index)
+                    }
+                }
+            }
+
+		}
+
+        var CursorControl = function() {
+            this.beatSubdivisions = 2;
+            this.onStart = function() {
+                console.log("The tune has started playing.");
+            }
+            this.onFinished = function() {
+                console.log("The tune has stopped playing.");
+            }
+            this.onBeat = function(beatNumber) {
+                console.log("Beat " + beatNumber + " is happening.");
+            }
+            this.onEvent = function(event) {
+                console.log("An event is happening", event);
+                beatCallbackMin(event)
+            }
+        }
+        var cursorControl = new CursorControl();
+
+        var swing = 0.5
+        var swing_f = 0.0625
+
+        function sequenceCallback(tracks) {
+            console.log(tracks)
+            // The beats are 0.25 long so the amount of swing needs to be between 0 and 0.125,
+            // but practically it needs to be a bit smaller so that it doesn't sound like a grace note.
+            // var swing = 0.1 - 0.1 / document.getElementById("swing").value;
+            // var swing = 0.1 - 0.1 / 0.0675;
+            var add_swing = swing_f * 2 * (swing - 0.5)
+            //document.getElementById("coefficient").innerText = swing;
+            var track = tracks[0];
+            for (var i = 0; i < track.length; i++) {
+                var event = track[i];
+                if (event.start % (swing_f * 2) == swing_f) {
+                    // This is the off beat
+                    event.start += add_swing;
+                } else {
+                    // This is the beat
+                    // event.end += swing;
+                }
+            }
+        }
+
+        var abcOptions = { add_classes: true };
+        var audioParams = { chordsOff: true, sequenceCallback: sequenceCallback  };
+
+        if (ABCJS.synth.supportsAudio()) {
+            var synthControl = new ABCJS.synth.SynthController();
+            synthControl.load("#audio_junjao", 
+                cursorControl, 
+                {
+                    displayLoop: true, 
+                    displayRestart: true, 
+                    displayPlay: true, 
+                    displayProgress: true, 
+                    displayWarp: true
+                }
+            );
+
+            var visualObj = ABCJS.renderAbc("paper_junjao", 
+                abc_junjao, abcOptions);
+
+            document.getElementById("paper_junjao").style['overflow'] = null
+            document.getElementById("paper_junjao").style['overflow-x'] = 'auto'
+            document.getElementById("paper_junjao").style['overflow-y'] = 'hidden'
+
+            var notes = document.querySelectorAll("#paper_junjao path[data-index]");
+
+            var cursor = createCursor();
+
+            console.log("junjao")
+
+            var createSynth = new ABCJS.synth.CreateSynth();
+            createSynth.init({ visualObj: visualObj[0] }).then(function () {
+                synthControl.setTune(visualObj[0], false, audioParams).then(function () {
+                    console.log("Audio successfully loaded.")
+                }).catch(function (error) {
+                    console.warn("Audio problem:", error);
+                });
+            }).catch(function (error) {
+                console.warn("Audio problem:", error);
+            });
+        } else {
+            document.querySelector("#audio").innerHTML = 
+                "Audio is not supported in this browser.";
+            }
+    }
+
+    load_junjao()
+
+</script>
+</html>

@@ -40,7 +40,7 @@
 			return cursor;
 		}
 
-        var prev_idx = -1
+        var prev_idx = []
 
         function beatCallbackMin(position) {
             console.log(position)
@@ -55,19 +55,26 @@
             cursor.setAttribute("x2", x2);
             cursor.setAttribute("y1", y1);
             cursor.setAttribute("y2", y2);
-            let i = 0;
-            for (; i < position.elements[0].length; i++){
-                if (position.elements[0][i].attributes["data-index"] != undefined){
-                    break
-                }
+
+            for (let idx in prev_idx) {
+                notes[prev_idx[idx]].classList.remove("color")
             }
 
-            var index = parseInt(position.elements[0][i].attributes["data-index"].value);
-            notes[index].classList.add("color")
-            if (prev_idx != -1) {
-                notes[prev_idx].classList.remove("color")
+            prev_idx = []
+
+            
+            for (id in position.elements) {
+                let positions = position.elements[id]
+                let i = 0;
+                for (; i < positions.length; i++){
+                    if (positions[i].attributes["data-index"] != undefined){
+                        var index = parseInt(positions[i].attributes["data-index"].value);
+                        console.log("INdex: ",index)
+                        notes[index].classList.add("color")
+                        prev_idx.push(index)
+                    }
+                }
             }
-            prev_idx = index
 
 		}
 
@@ -136,7 +143,7 @@
             document.getElementById("paper_ongaku_yameta").style['overflow-x'] = 'auto'
             document.getElementById("paper_ongaku_yameta").style['overflow-y'] = 'hidden'
 
-            var notes = document.querySelectorAll("#paper_ongaku_yameta .abcjs-note");
+            var notes = document.querySelectorAll("#paper_ongaku_yameta path[data-index]");
 
             var cursor = createCursor();
 
