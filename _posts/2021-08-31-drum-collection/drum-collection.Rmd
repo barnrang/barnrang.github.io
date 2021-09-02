@@ -17,7 +17,15 @@ output:
     toc_float: true
 ---
 
-# 8-beat double bass
+# What are these?
+
+I have started to play drum since the Covid-19 pandemic. I found that the more I played, the more I can appreciate music especially those rhythm aspect. As a result, listening to different genres of song turn out to be enjoyable (before, I'm kinda frame myself toward more pop, rock, anime song mostly). In this article, I list those chunk of phrases that I found creative and worth practice here. You can try to change the BPM so it is easier to listen. 
+
+The note sheet and audio in this article was generated using the awesome Javascript library [abcjs](https://github.com/paulrosen/abcjs). Recommend to try it out! 
+
+# Drum Beats!
+
+## 8-beat double bass
 
 ### คนที่ถูกรัก Bodyslam
 
@@ -37,7 +45,7 @@ Super well-known phrase isn't it?
 htmltools::includeHTML("abcdrumnotes/html/pornhub.html")
 ```
 
-# Swing
+## Swing
 ### Hakujitsu Verse 2
 
 Here is one of the most used phrase in Japanese songs (especially Kingnu). The following phrase is picked up from the Verse 2 of Hakujitsu(白日). The double bass sound pumps up a bouncy feeling. Other songs that use this phrase are Vinyl, Cry baby, Giragira (ギラギラ).
@@ -56,7 +64,7 @@ This phrase mix 16-beat swing hi-hat with some "pause" to even emphasize more on
 htmltools::includeHTML("abcdrumnotes/html/hakujitsu_intro.html")
 ```
 
-# Back-beat mix
+## Back-beat mix
 
 ### だから僕は音楽をやめた・Moonlight Yorushika
 
