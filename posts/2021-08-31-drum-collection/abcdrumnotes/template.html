@@ -89,8 +89,32 @@
         }
         var cursorControl = new CursorControl();
 
+        var swing = $swing
+        var swing_f = $swing_tempo
+
+        function sequenceCallback(tracks) {
+            console.log(tracks)
+            // The beats are 0.25 long so the amount of swing needs to be between 0 and 0.125,
+            // but practically it needs to be a bit smaller so that it doesn't sound like a grace note.
+            // var swing = 0.1 - 0.1 / document.getElementById("swing").value;
+            // var swing = 0.1 - 0.1 / 0.0675;
+            var add_swing = swing_f * 2 * (swing - 0.5)
+            //document.getElementById("coefficient").innerText = swing;
+            var track = tracks[0];
+            for (var i = 0; i < track.length; i++) {
+                var event = track[i];
+                if (event.start % (swing_f * 2) == swing_f) {
+                    // This is the off beat
+                    event.start += add_swing;
+                } else {
+                    // This is the beat
+                    // event.end += swing;
+                }
+            }
+        }
+
         var abcOptions = { add_classes: true };
-        var audioParams = { chordsOff: true };
+        var audioParams = { chordsOff: true, sequenceCallback: sequenceCallback  };
 
         if (ABCJS.synth.supportsAudio()) {
             var synthControl = new ABCJS.synth.SynthController();

@@ -1,0 +1,15 @@
+X:1
+T:Hakujitsu (Intro)
+M:4/4
+Q:1/4=93 "Swing 1/16"
+L:1/8
+%%flatbeams 1
+%%percmap ^g Closed-Hi-Hat x
+%%percmap _g Open-Hi-Hat x
+%%percmap F Bass-Drum-1
+%%percmap c Acoustic-Snare
+%%percmap _D Pedal-Hi-Hat x
+%%percmap _a Crash-Cymbal-1 x
+K:C clef=perc
+V:ALL stem=up 
+|:[F^g]2 c/^g/^g/[^gF]/ [F^g][F!open!_g] c/^g/^g/[F^g]/:|

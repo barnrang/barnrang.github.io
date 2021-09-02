@@ -12,17 +12,12 @@ categories:
 output:
   distill::distill_article:
     self_contained: false
+    toc: true
+    toc_depth: 2
+    toc_float: true
 ---
 
-### だから僕は音楽をやめた・Moonlight Yorushika
-
-Backbeat with several mixture of 16-th note, 24-th note (sixth-note). Most satisfied phrase throughout the song (actually the whole song is feaking good, tons of ghost notes)
-
-```{r echo = FALSE, layout="l-page"}
-
-library(htmltools)
-htmltools::includeHTML("abcdrumnotes/html/ongaku_yameta.html")
-```
+# 8-beat double bass
 
 ### คนที่ถูกรัก Bodyslam
 
@@ -41,6 +36,38 @@ Super well-known phrase isn't it?
 
 htmltools::includeHTML("abcdrumnotes/html/pornhub.html")
 ```
+
+# Swing
+### Hakujitsu Verse 2
+
+Here is one of the most used phrase in Japanese songs (especially Kingnu). The following phrase is picked up from the Verse 2 of Hakujitsu(白日). The double bass sound pumps up a bouncy feeling. Other songs that use this phrase are Vinyl, Cry baby, Giragira (ギラギラ).
+
+```{r echo = FALSE, layout="l-page"}
+
+htmltools::includeHTML("abcdrumnotes/html/hakujitsu.html")
+```
+
+### Hakujittsu Intro
+
+This phrase mix 16-beat swing hi-hat with some "pause" to even emphasize more on the bouncy feeling. It was said by the Kingnu's drummer that the hi-hat is played one-hand.
+
+```{r echo = FALSE, layout="l-page"}
+
+htmltools::includeHTML("abcdrumnotes/html/hakujitsu_intro.html")
+```
+
+# Back-beat mix
+
+### だから僕は音楽をやめた・Moonlight Yorushika
+
+Backbeat with several mixture of 16-th note, 24-th note (sixth-note). Most satisfied phrase throughout the song (actually the whole song is feaking good, tons of ghost notes)
+
+```{r echo = FALSE, layout="l-page"}
+
+library(htmltools)
+htmltools::includeHTML("abcdrumnotes/html/ongaku_yameta.html")
+```
+
 
 
 
