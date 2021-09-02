@@ -1,5 +1,6 @@
 name: "distill"
 title: "Napat's Page"
+favicon: images/mame.png
 description: |
   Napat's Page
 output_dir: "."
