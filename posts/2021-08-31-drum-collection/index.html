@@ -20,19 +20,19 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
-code.sourceCode > span { display: inline-block; line-height: 1.25; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-code.sourceCode > span:empty { height: 1.2em; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
-code.sourceCode { white-space: pre; position: relative; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
 div.sourceCode { margin: 1em 0; }
 pre.sourceCode { margin: 0; }
 @media screen {
 div.sourceCode { overflow: auto; }
 }
 @media print {
-code.sourceCode { white-space: pre-wrap; }
-code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -52,7 +52,7 @@ pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-le
 div.sourceCode
   {   }
 @media screen {
-code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 code span.al { color: #ad0000; } /* Alert */
 code span.an { color: #5e5e5e; } /* Annotation */
@@ -118,7 +118,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_rmarkdown_metadata-->
   
   <script type="text/json" id="radix-resource-manifest">
-  {"type":"character","attributes":{},"value":["abcdrumnotes/converter.py","abcdrumnotes/html/abcjs-audio.css","abcdrumnotes/html/abcjs-basic-min.js","abcdrumnotes/html/hakujitsu_intro.html","abcdrumnotes/html/hakujitsu.html","abcdrumnotes/html/junjao copy.html","abcdrumnotes/html/junjao.html","abcdrumnotes/html/kingnu copy.html","abcdrumnotes/html/kingnu.html","abcdrumnotes/html/kontitookrak.html","abcdrumnotes/html/ongaku_yameta.html","abcdrumnotes/html/pornhub copy.html","abcdrumnotes/html/pornhub.html","abcdrumnotes/template.html","abcdrumnotes/txt/hakujitsu_intro.swing","abcdrumnotes/txt/hakujitsu_intro.txt","abcdrumnotes/txt/hakujitsu.swing","abcdrumnotes/txt/hakujitsu.txt","abcdrumnotes/txt/junjao.txt","abcdrumnotes/txt/kontitookrak.txt","abcdrumnotes/txt/ongaku_yameta.txt","abcdrumnotes/txt/pornhub.txt","abcjs-audio.css","abcjs-basic-min.js","drum-collection_files/anchor-4.2.2/anchor.min.js","drum-collection_files/bowser-1.9.3/bowser.min.js","drum-collection_files/distill-2.2.21/template.v2.js","drum-collection_files/jquery-1.11.3/jquery.min.js","drum-collection_files/popper-2.6.0/popper.min.js","drum-collection_files/tippy-6.2.7/tippy-bundle.umd.min.js","drum-collection_files/tippy-6.2.7/tippy-light-border.css","drum-collection_files/tippy-6.2.7/tippy.css","drum-collection_files/tippy-6.2.7/tippy.umd.min.js","drum-collection_files/webcomponents-2.0.0/webcomponents.js"]}
+  {"type":"character","attributes":{},"value":["abcdrumnotes/converter.py","abcdrumnotes/html/abcjs-audio.css","abcdrumnotes/html/abcjs-basic-min.js","abcdrumnotes/html/amen_break.html","abcdrumnotes/html/hakujitsu_intro.html","abcdrumnotes/html/hakujitsu.html","abcdrumnotes/html/junjao copy.html","abcdrumnotes/html/junjao.html","abcdrumnotes/html/kingnu copy.html","abcdrumnotes/html/kingnu.html","abcdrumnotes/html/kontitookrak.html","abcdrumnotes/html/ongaku_yameta.html","abcdrumnotes/html/pornhub copy.html","abcdrumnotes/html/pornhub.html","abcdrumnotes/template.html","abcdrumnotes/txt/amen_break.txt","abcdrumnotes/txt/hakujitsu_intro.swing","abcdrumnotes/txt/hakujitsu_intro.txt","abcdrumnotes/txt/hakujitsu.swing","abcdrumnotes/txt/hakujitsu.txt","abcdrumnotes/txt/junjao.txt","abcdrumnotes/txt/kontitookrak.txt","abcdrumnotes/txt/ongaku_yameta.txt","abcdrumnotes/txt/pornhub.txt","abcjs-audio.css","abcjs-basic-min.js","drum-collection_files/anchor-4.2.2/anchor.min.js","drum-collection_files/bowser-1.9.3/bowser.min.js","drum-collection_files/distill-2.2.21/template.v2.js","drum-collection_files/header-attrs-2.10/header-attrs.js","drum-collection_files/jquery-1.11.3/jquery.min.js","drum-collection_files/popper-2.6.0/popper.min.js","drum-collection_files/tippy-6.2.7/tippy-bundle.umd.min.js","drum-collection_files/tippy-6.2.7/tippy-light-border.css","drum-collection_files/tippy-6.2.7/tippy.css","drum-collection_files/tippy-6.2.7/tippy.umd.min.js","drum-collection_files/webcomponents-2.0.0/webcomponents.js"]}
   </script>
   <!--radix_placeholder_navigation_in_header-->
 <meta name="distill:offset" content="../.."/>
@@ -2042,6 +2042,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 
 <!--/radix_placeholder_distill-->
+  <script src="../../site_libs/header-attrs-2.10/header-attrs.js"></script>
   <script src="../../site_libs/jquery-1.11.3/jquery.min.js"></script>
   <script src="../../site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="../../site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
@@ -2108,7 +2109,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <h3>Contents</h3>
 <ul>
 <li><a href="#what-are-these">What are these?</a></li>
-<li><a href="#drum-beats">Drum Beats!</a><ul>
+<li><a href="#drum-beats">Drum Beats!</a>
+<ul>
 <li><a href="#beat-double-bass">8-beat double bass</a></li>
 <li><a href="#swing">Swing</a></li>
 <li><a href="#back-beat-mix">Back-beat mix</a></li>
@@ -2121,7 +2123,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <p>The note sheet and audio in this article was generated using the awesome Javascript library <a href="https://github.com/paulrosen/abcjs">abcjs</a>. Recommend to try it out!</p>
 <h1 id="drum-beats">Drum Beats!</h1>
 <h2 id="beat-double-bass">8-beat double bass</h2>
-<h3 id="คนที่ถูกรัก-bodyslam">คนที่ถูกรัก Bodyslam</h3>
+<h3 id="คนทถกรก-bodyslam">คนที่ถูกรัก Bodyslam</h3>
 <p>Double bass of 16-th and 32-nd notes. Pretty classic song and the bass drum really shows up in this. Perhaps, good for practicing my double bass….</p>
 <div class="layout-chunk" data-layout="l-page">
 <!DOCTYPE html>
@@ -2467,6 +2469,181 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     load_pornhub()
+
+</script>
+</html>
+</div>
+<h3 id="amen-break">Amen Break</h3>
+<p>The most sampled phrase, drum’n bass!</p>
+<div class="layout-chunk" data-layout="l-page">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.ico" type="image/x-icon"/>
+  <link rel="stylesheet" href="examples-styles.css"/>
+  <link rel="stylesheet" href="abcjs-audio.css"/>
+    <script src="./abcjs-basic-min.js" type="text/javascript"></script>
+    <style media="screen" type="text/css">
+        .color {
+            stroke: red;
+            fill: red;
+        }
+      </style>
+</head>
+<body onload="load_amen_break()">
+  <div class="container">
+    <div id="paper_amen_break" class="scroll_note"></div>
+    <div id="audio_amen_break"></div>
+  </div>
+</body>
+<script type="text/javascript">
+    //var abc = `X: 1\nM: 4/4\nL: 1/4\nU:n=!style=x!\nK:perc\n%%percmap\nV:ALL stem=up\n!open!n^g !open!n^g ng ng`;
+
+    var abc_amen_break = `X:1\nT:Amen Break\nM:4/4\nQ:1/4=136\nL:1/8\n%%flatbeams 1\n%%percmap ^f Ride-Cymbal-1 x\n%%percmap ^g Closed-Hi-Hat x\n%%percmap _g Open-Hi-Hat x\n%%percmap F Bass-Drum-1\n%%percmap D Pedal-Hi-Hat x\n%%percmap c Acoustic-Snare\n%%percmap _D Pedal-Hi-Hat x\n%%percmap _a Crash-Cymbal-1 x\nK:C clef=perc\n%%score (T1 T2 T3)\nV:T1 ALL stem=up \nV:T2 ALL step=up\nV:T3 ALL stem=down\n[V:T1] |^f^f[^fc]^f/c/ ^f/c/^f[c^f]^f/c/ | ^f^f[^fc]^f/c/ ^f/c/^f[c^f]^f/c/ |  ^f^f[^fc]^f/c/ ^f/c/^f^f[c^f] |  ^f/c/^f[^fc]^f/c/ ^f/c/_a^f[c^f] |\n[V:T3] |FF xxxF/F/xx | FF xxxF/F/xx | FF xxxFxx | xF/F/ xxxFxx |`;
+    
+    function load_amen_break() {
+
+        function createCursor() {
+            var svg = document.querySelector("#paper_amen_break svg");
+            var cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            cursor.setAttribute("class", "abcjs-cursor");
+            cursor.setAttributeNS(null, 'x1', 0);
+            cursor.setAttributeNS(null, 'y1', 0);
+            cursor.setAttributeNS(null, 'x2', 0);
+            cursor.setAttributeNS(null, 'y2', 0);
+            svg.appendChild(cursor);
+            return cursor;
+        }
+
+        var prev_idx = []
+
+        function beatCallbackMin(position) {
+            console.log(position)
+            var x1, x2, y1, y2;
+            
+            x1 = position.left - 2;
+            x2 = position.left - 2;
+            y1 = position.top;
+            y2 = position.top + position.height;
+            
+            cursor.setAttribute("x1", x1);
+            cursor.setAttribute("x2", x2);
+            cursor.setAttribute("y1", y1);
+            cursor.setAttribute("y2", y2);
+
+            for (let idx in prev_idx) {
+                notes[prev_idx[idx]].classList.remove("color")
+            }
+
+            prev_idx = []
+
+            
+            for (id in position.elements) {
+                let positions = position.elements[id]
+                let i = 0;
+                for (; i < positions.length; i++){
+                    if (positions[i].attributes["data-index"] != undefined){
+                        var index = parseInt(positions[i].attributes["data-index"].value);
+                        console.log("INdex: ",index)
+                        notes[index].classList.add("color")
+                        prev_idx.push(index)
+                    }
+                }
+            }
+
+        }
+
+        var CursorControl = function() {
+            this.beatSubdivisions = 2;
+            this.onStart = function() {
+                console.log("The tune has started playing.");
+            }
+            this.onFinished = function() {
+                console.log("The tune has stopped playing.");
+            }
+            this.onBeat = function(beatNumber) {
+                console.log("Beat " + beatNumber + " is happening.");
+            }
+            this.onEvent = function(event) {
+                console.log("An event is happening", event);
+                beatCallbackMin(event)
+            }
+        }
+        var cursorControl = new CursorControl();
+
+        var swing = 0.5
+        var swing_f = 0.0625
+
+        function sequenceCallback(tracks) {
+            console.log(tracks)
+            // The beats are 0.25 long so the amount of swing needs to be between 0 and 0.125,
+            // but practically it needs to be a bit smaller so that it doesn't sound like a grace note.
+            // var swing = 0.1 - 0.1 / document.getElementById("swing").value;
+            // var swing = 0.1 - 0.1 / 0.0675;
+            var add_swing = swing_f * 2 * (swing - 0.5)
+            //document.getElementById("coefficient").innerText = swing;
+            var track = tracks[0];
+            for (var i = 0; i < track.length; i++) {
+                var event = track[i];
+                if (event.start % (swing_f * 2) == swing_f) {
+                    // This is the off beat
+                    event.start += add_swing;
+                } else {
+                    // This is the beat
+                    // event.end += swing;
+                }
+            }
+        }
+
+        var abcOptions = { add_classes: true };
+        var audioParams = { chordsOff: true, sequenceCallback: sequenceCallback  };
+
+        if (ABCJS.synth.supportsAudio()) {
+            var synthControl = new ABCJS.synth.SynthController();
+            synthControl.load("#audio_amen_break", 
+                cursorControl, 
+                {
+                    displayLoop: true, 
+                    displayRestart: true, 
+                    displayPlay: true, 
+                    displayProgress: true, 
+                    displayWarp: true
+                }
+            );
+
+            var visualObj = ABCJS.renderAbc("paper_amen_break", 
+                abc_amen_break, abcOptions);
+
+            document.getElementById("paper_amen_break").style['overflow'] = null
+            document.getElementById("paper_amen_break").style['overflow-x'] = 'auto'
+            document.getElementById("paper_amen_break").style['overflow-y'] = 'hidden'
+
+            var notes = document.querySelectorAll("#paper_amen_break path[data-index]");
+
+            var cursor = createCursor();
+
+            console.log("amen_break")
+
+            var createSynth = new ABCJS.synth.CreateSynth();
+            createSynth.init({ visualObj: visualObj[0] }).then(function () {
+                synthControl.setTune(visualObj[0], false, audioParams).then(function () {
+                    console.log("Audio successfully loaded.")
+                }).catch(function (error) {
+                    console.warn("Audio problem:", error);
+                });
+            }).catch(function (error) {
+                console.warn("Audio problem:", error);
+            });
+        } else {
+            document.querySelector("#audio").innerHTML = 
+                "Audio is not supported in this browser.";
+            }
+    }
+
+    load_amen_break()
 
 </script>
 </html>
@@ -2998,7 +3175,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 </html>
 </div>
-<h3 id="จันทร์เจ้า-chan-chao">จันทร์เจ้า (Chan-chao)</h3>
+<h3 id="จนทรเจา-chan-chao">จันทร์เจ้า (Chan-chao)</h3>
 <p>This phrase was used almost every part in the song “Junjao” by Slot Machine. Its snare drum gives me a kind of running vibe. Maybe similar to train beat some how (Not exactly though).</p>
 <div class="layout-chunk" data-layout="l-page">
 <!DOCTYPE html>

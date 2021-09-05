@@ -45,6 +45,15 @@ Super well-known phrase isn't it?
 htmltools::includeHTML("abcdrumnotes/html/pornhub.html")
 ```
 
+### Amen Break
+
+The most sampled phrase, drum'n bass!
+
+```{r echo = FALSE, layout="l-page"}
+
+htmltools::includeHTML("abcdrumnotes/html/amen_break.html")
+```
+
 ## Swing
 ### Hakujitsu Verse 2
 
