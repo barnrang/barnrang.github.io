@@ -1,0 +1,46 @@
+---
+title: "Quantum trainable embedding for variational quantum classifier"
+description: |
+  An attempt to put discrete stuff into quantum world
+author:
+  - name: Napat Thumwanit
+    affiliation: The University of Tokyo, Computer Science
+  - name: Chayaphol Lortararprasert
+    affiliation: The University of Tokyo, Mechanical Engineer
+  - name: Hiroshi Yano
+    affiliation: Keio University, Applied Physics and Physico-Informatics
+  - name: Rudy Raymond
+    affiliation: IBM Japan, IBM Quantum
+date: 09-06-2021
+output:
+  distill::distill_article:
+    self_contained: false
+    toc: true
+    toc_depth: 2
+    toc_float: true
+bibliography: ref.yaml
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+Our work was accepted as poster in [IEEE QCE2021](https://qce.quantum.ieee.org/). Our paper can be found [here](https://arxiv.org/abs/2106.09415). You can run the experiment using our [code](https://github.com/barnrang/Trainable-Embedding-QML).
+
+# Overall
+
+## Discrete feature in Machine Learning
+
+
+# Previous approach
+
+## Classical logistic to Variational Quantum Classifier
+
+# Our approach
+
+
+# Result
+
+
+

@@ -5,6 +5,7 @@ description: |
 author:
   - name: Napat Thumwanit
 date: 2020-5-21
+update: "`r Sys.Date()`"
 categories: 
   - lecture
   - Thai
@@ -13,6 +14,9 @@ output:
     self_contained: false
 
 ---
+
+Code Lecture 1, 3: [[github]](https://github.com/barnrang/python-lecture)
+
 # Lecture 1
 Python ขั้นพื้นฐาน
 

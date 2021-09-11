@@ -5,7 +5,7 @@ description: |
 author:
   - name: Napat Thumwanit
     url: {}
-date: 08-31-2021
+date: "`r Sys.Date()`"
 categories:
   - Drum
   - Entertainment

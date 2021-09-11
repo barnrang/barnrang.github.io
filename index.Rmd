@@ -37,6 +37,10 @@ Laboratory: [Yamashita Yukihiko](http://www.ide.titech.ac.jp/~yylab/) - Studying
 - Machine Learning Engineer, Part-time
 - Using deep learning and machine learning to approach clients' problem such as image-based recommendation system, product stock prediction, social network analysis.
 
+### Teaching work(s)
+- *Introduction to Computer System, UTokyo, 2021 S2, (OCS2021S2)*: As Teaching Assistant (TA)
+- *Basic Python Coding with Application*: A course for my Thai friends in Tokyo Institute of Technology. <a href="posts/2021-08-31-python-lecture/index.html">[blog]</a>
+
 ## Publication
 - Characterization and Enumeration of Good Punctured Polynomials over Finite Fields *International Journal of Mathematics and Mathematical Sciences, 2016* [[paper]](https://www.hindawi.com/journals/ijmms/2016/6093219/)
 - Study of Noise Injection and Gradient Regularization Toward Better Generalization *Bachelor Thesis, 2020* [[paper]](https://github.com/barnrang/Tokyo-tech-Exp/blob/master/Grad_norm/B4_thesis.pdf)
