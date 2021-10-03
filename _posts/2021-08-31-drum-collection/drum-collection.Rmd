@@ -55,7 +55,17 @@ htmltools::includeHTML("abcdrumnotes/html/amen_break.html")
 ```
 
 ## Swing
-### Hakujitsu Verse 2
+
+### Money (Pink Floyd)
+
+Simple yet classic phrase of 7/4. A small 1/8 swing on the bass drum was included.
+
+```{r echo = FALSE, layout="l-page"}
+
+htmltools::includeHTML("abcdrumnotes/html/money.html")
+```
+
+### Hakujitsu Verse 2 (Kingnu)
 
 Here is one of the most used phrase in Japanese songs (especially Kingnu). The following phrase is picked up from the Verse 2 of Hakujitsu(白日). The double bass sound pumps up a bouncy feeling. Other songs that use this phrase are Vinyl, Cry baby, Giragira (ギラギラ).
 
@@ -64,7 +74,7 @@ Here is one of the most used phrase in Japanese songs (especially Kingnu). The f
 htmltools::includeHTML("abcdrumnotes/html/hakujitsu.html")
 ```
 
-### Hakujittsu Intro
+### Hakujittsu Intro (Kingnu)
 
 This phrase mix 16-beat swing hi-hat with some "pause" to even emphasize more on the bouncy feeling. It was said by the Kingnu's drummer that the hi-hat is played one-hand.
 

@@ -61,6 +61,8 @@ Here are my...
 - <a href="https://code.asiatojapan.com/" target="_blank">Code to Japan December 2020, AI competition</a>: 13th place
 - <a href="https://careers.shopee.sg/codeleague/" target="_blank">Shopee Code League 2021</a>: student category top 30 
 
+- <a href="https://www.titech.ac.jp/english/news/2021/061930?fbclid=IwAR1dXVDzcs5vMzt8FgbZuOYwOP23WCGtULuvLwBtFWlYLMV1TuV3XL3x9X8" target="_blank">Tokyo Institute of Technology ExS Challenge Pitch Award</a>: Group "Unsolved" 
+
 
 ## Fun stuff
 - Omniglot shooting game!

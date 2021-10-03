@@ -1,0 +1,20 @@
+X:1
+T:Money
+M:7/4
+Q:1/4=135 "Swing 1/8"
+L:1/4
+%%flatbeams 1
+%%percmap ^f Ride-Cymbal-1 x
+%%percmap ^g Closed-Hi-Hat x
+%%percmap _g Open-Hi-Hat x
+%%percmap F Bass-Drum-1
+%%percmap D Pedal-Hi-Hat x
+%%percmap c Acoustic-Snare
+%%percmap _D Pedal-Hi-Hat x
+%%percmap _a Crash-Cymbal-1 x
+K:C clef=perc
+%%score (T1 T3)
+V:T1 ALL stem=up
+V:T3 ALL stem=down
+[V:T1] |: _a[^gc]^g[^gc]^g[^gc]_a :|
+[V:T3] |: F x F/F/ x F x F :|
