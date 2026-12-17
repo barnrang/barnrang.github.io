@@ -6,22 +6,22 @@ description: |
 author:
   - name: Napat Thumwanit 
     url: https://github.com/barnrang
-    affiliation: The University of Tokyo, Computer Science
-    affiliation_url: https://www.i.u-tokyo.ac.jp/index_e.shtml
+    affiliation: Indeed Technologies Japan
+    affiliation_url: https://www.indeed.com/
 date: "`r Sys.Date()`"
 ---
 
 ## About Me
-A student who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.
+A ~~student~~ software engineer who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.
 
-```{r profile, out.width='0.33%', fig.show='hold', fig.cap="Me, a boar hunter.", out.extra="class=external", echo=FALSE}
+```{r profile, out.width='100%', fig.show='hold', fig.cap="Me, a boar hunter.", out.extra="class=external", echo=FALSE}
 knitr::include_graphics("images/profile.jpeg")
 ```
 
 As you can see in Figure \@ref(fig:profile), hiking and outdoor stuff is part of my life (Let's go).
 
 ## Education
-### Masters, 2020~ The University of Tokyo
+### Master, 2020~2022 The University of Tokyo
 Laboratory: [Akiko Aizawa](https://www-al.nii.ac.jp/) - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on [Amazon Mechanical Turk](https://www.mturk.com/) to collect large-scale dataset
 
 ### Undergraduate, 2016~2020 Tokyo Institute of Technology
@@ -33,19 +33,33 @@ Laboratory: [Yamashita Yukihiko](http://www.ide.titech.ac.jp/~yylab/) - Studying
 - Server, website management and development
 - Web-app development for Thai students financial support management in Japan during Covid 19. (Supported by MUFG)
 
-### [Liaro Inc.](https://liaro.ai/) 2018 - Now
+### [Liaro Inc.](https://liaro.ai/) 2018 - 2020
 - Machine Learning Engineer, Part-time
 - Using deep learning and machine learning to approach clients' problem such as image-based recommendation system, product stock prediction, social network analysis.
+
+### [SIND AI](https://sind-ai.com/en) 2023-2025
+- Full-stack AI Engineer, Part-time
+- Caretomo: Using LLM and speech-to-text model to help nurses summarizing documents into SOAP format
+
+### [Indeed/Indeed Technologies Japan](https://www.indeed.com/) 2022-Present
+- Full-stack Developer, web, mobile app, and backend
+- Data pipelining for data analysis and machine learning model training. 
+- LLM knowledge distillation to small language model (SLM) and continuous model performance evaluation pipeline
 
 ### Teaching work(s)
 - *Introduction to Computer System, UTokyo, 2021 S2, (OCS2021S2)*: As Teaching Assistant (TA)
 - *Basic Python Coding with Application*: A course for my Thai friends in Tokyo Institute of Technology. <a href="posts/2021-08-31-python-lecture/index.html">[blog]</a>
+- Indeed Technologies Japan, Mentor of company-wide 6-week LLM workshop building Language Model from scratch with more than 100 participants.
 
 ## Publication
-- Characterization and Enumeration of Good Punctured Polynomials over Finite Fields *International Journal of Mathematics and Mathematical Sciences, 2016* [[paper]](https://www.hindawi.com/journals/ijmms/2016/6093219/)
-- Study of Noise Injection and Gradient Regularization Toward Better Generalization *Bachelor Thesis, 2020* [[paper]](https://github.com/barnrang/Tokyo-tech-Exp/blob/master/Grad_norm/B4_thesis.pdf)
-- Trainable Discrete Feature Embeddings for Variational Quantum Classifier, *IEEE QCE21 Poster, 2021*, *IBM-Q Machine Learning Team Seminar 2021/7/12* [[paper]](https://arxiv.org/abs/2106.09415) [[code]](https://github.com/barnrang/Trainable-Embedding-QML)
+- Trainable Discrete Feature Embeddings for Variational Quantum Classifier, *IEEE QCE21, 2021*, *IBM-Q Machine Learning Team Seminar 2021/7/12* [[paper]](https://arxiv.org/abs/2106.09415) [[code]](https://github.com/barnrang/Trainable-Embedding-QML)
 - Embracing Ambiguity: Shifting the Training Target of NLI Models, *ACL-IJCNLP, 2021* [[paper]](https://aclanthology.org/2021.acl-short.109/) [[code]](https://github.com/mariomeissner/AmbiNLI)
+- Characterization and Enumeration of Good Punctured Polynomials over Finite Fields *International Journal of Mathematics and Mathematical Sciences, 2016* [[paper]](https://www.hindawi.com/journals/ijmms/2016/6093219/)
+
+### Thesis
+- Study of Noise Injection and Gradient Regularization Toward Better Generalization *Bachelor's Thesis, 2020* [[paper]](https://github.com/barnrang/Tokyo-tech-Exp/blob/master/Grad_norm/B4_thesis.pdf)
+- Adversarial-Social IQA: An Adversarial Commonsense Benchmark Focusing on Association Biases *Master's Thesis, 202* [[paper]](https://github.com/barnrang/Tokyo-tech-Exp/blob/master/Master%20Thesis%20Napat%20Thumwanit.pdf)
+
             
 
 ## Competitions

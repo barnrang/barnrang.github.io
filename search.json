@@ -6,7 +6,7 @@
       "description": "Some additional details about the blog",
       "author": [],
       "contents": "\n\n\n\n",
-      "last_modified": "2021-10-04T00:04:04+09:00"
+      "last_modified": "2026-12-18T00:44:17+09:00"
     },
     {
       "path": "article.html",
@@ -20,14 +20,14 @@
       ],
       "date": "`r Sys.Date()`",
       "contents": "\nDistill is a publication format for scientific and technical writing, native to the web.\nLearn more about using Distill for R Markdown at https://rstudio.github.io/distill.\n\n\n\n",
-      "last_modified": "2021-10-04T00:04:07+09:00"
+      "last_modified": "2026-12-18T00:44:17+09:00"
     },
     {
       "path": "blogs.html",
       "title": "Blog's post",
       "author": [],
       "contents": "\n\n\n\n",
-      "last_modified": "2021-10-04T00:04:12+09:00"
+      "last_modified": "2026-12-18T00:44:18+09:00"
     },
     {
       "path": "index.html",
@@ -40,8 +40,8 @@
         }
       ],
       "date": "`r Sys.Date()`",
-      "contents": "\nAbout Me\nA student who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.\n\n\n\nFigure 1: Me, a boar hunter.\n\n\n\nAs you can see in Figure 1, hiking and outdoor stuff is part of my life (Let’s go).\nEducation\nMasters, 2020~ The University of Tokyo\nLaboratory: Akiko Aizawa - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on Amazon Mechanical Turk to collect large-scale dataset\nUndergraduate, 2016~2020 Tokyo Institute of Technology\nLaboratory: Yamashita Yukihiko - Studying about the effect of noise injection and gradient regularization toward the generalization of the neural network under small number of data.\nWork experience\nThai Students’ Association in Japan under the Royal Patronage (TSAJ) 2020 - 2021\nHead of Information Technology Division\nServer, website management and development\nWeb-app development for Thai students financial support management in Japan during Covid 19. (Supported by MUFG)\nLiaro Inc. 2018 - Now\nMachine Learning Engineer, Part-time\nUsing deep learning and machine learning to approach clients’ problem such as image-based recommendation system, product stock prediction, social network analysis.\nTeaching work(s)\nIntroduction to Computer System, UTokyo, 2021 S2, (OCS2021S2): As Teaching Assistant (TA)\nBasic Python Coding with Application: A course for my Thai friends in Tokyo Institute of Technology. [blog]\nPublication\nCharacterization and Enumeration of Good Punctured Polynomials over Finite Fields International Journal of Mathematics and Mathematical Sciences, 2016 [paper]\nStudy of Noise Injection and Gradient Regularization Toward Better Generalization Bachelor Thesis, 2020 [paper]\nTrainable Discrete Feature Embeddings for Variational Quantum Classifier, IEEE QCE21 Poster, 2021, IBM-Q Machine Learning Team Seminar 2021/7/12 [paper] [code]\nEmbracing Ambiguity: Shifting the Training Target of NLI Models, ACL-IJCNLP, 2021 [paper] [code]\nCompetitions\nHere are my… - Kaggle: https://www.kaggle.com/barnrang - Signate: https://signate.jp/profile\nCompetition records\nKaggle competition “ASHRAE - Great Energy Predictor III”: Bronze Medal 🥉\nSignate Student Cup (2020): 10th place, Gold Medal 🥇\nSignate Internship Competition (2020): 25th place, Silver Medal 🥈\nCode to Japan December 2020, AI competition: 13th place\nShopee Code League 2021: student category top 30\nTokyo Institute of Technology ExS Challenge Pitch Award: Group “Unsolved”\nFun stuff\nOmniglot shooting game! [blog] [code] [demo (coming soon…)]\nAnimal Crossing: New Horizon (どうぶつの森) auto-draw! [blog] [code]\n\n\n\n",
-      "last_modified": "2021-10-04T00:04:14+09:00"
+      "contents": "\nAbout Me\nA student software engineer who is crazy about Tech, advance research, and waifu. Currently in Tokyo, Japan.\n\n\n\nFigure 1: Me, a boar hunter.\n\n\n\nAs you can see in Figure 1, hiking and outdoor stuff is part of my life (Let’s go).\nEducation\nMaster, 2020~2022 The University of Tokyo\nLaboratory: Akiko Aizawa - Researching about creating adversarial commonsense benchmark using model-in-the-loop process with our developed platform on Amazon Mechanical Turk to collect large-scale dataset\nUndergraduate, 2016~2020 Tokyo Institute of Technology\nLaboratory: Yamashita Yukihiko - Studying about the effect of noise injection and gradient regularization toward the generalization of the neural network under small number of data.\nWork experience\nThai Students’ Association in Japan under the Royal Patronage (TSAJ) 2020 - 2021\nHead of Information Technology Division\nServer, website management and development\nWeb-app development for Thai students financial support management in Japan during Covid 19. (Supported by MUFG)\nLiaro Inc. 2018 - 2020\nMachine Learning Engineer, Part-time\nUsing deep learning and machine learning to approach clients’ problem such as image-based recommendation system, product stock prediction, social network analysis.\nSIND AI 2023-2025\nFull-stack AI Engineer, Part-time\nCaretomo: Using LLM and speech-to-text model to help nurses summarizing documents into SOAP format\nIndeed/Indeed Technologies Japan 2022-Present\nFull-stack Developer, web, mobile app, and backend\nData pipelining for data analysis and machine learning model training.\nLLM knowledge distillation to small language model (SLM) and continuous model performance evaluation pipeline\nTeaching work(s)\nIntroduction to Computer System, UTokyo, 2021 S2, (OCS2021S2): As Teaching Assistant (TA)\nBasic Python Coding with Application: A course for my Thai friends in Tokyo Institute of Technology. [blog]\nIndeed Technologies Japan, Mentor of company-wide 6-week LLM workshop building Language Model from scratch with more than 100 participants.\nPublication\nTrainable Discrete Feature Embeddings for Variational Quantum Classifier, IEEE QCE21, 2021, IBM-Q Machine Learning Team Seminar 2021/7/12 [paper] [code]\nEmbracing Ambiguity: Shifting the Training Target of NLI Models, ACL-IJCNLP, 2021 [paper] [code]\nCharacterization and Enumeration of Good Punctured Polynomials over Finite Fields International Journal of Mathematics and Mathematical Sciences, 2016 [paper]\nThesis\nStudy of Noise Injection and Gradient Regularization Toward Better Generalization Bachelor’s Thesis, 2020 [paper]\nAdversarial-Social IQA: An Adversarial Commonsense Benchmark Focusing on Association Biases Master’s Thesis, 202 [paper]\nCompetitions\nHere are my…\n- Kaggle: https://www.kaggle.com/barnrang\n- Signate: https://signate.jp/profile\nCompetition records\nKaggle competition “ASHRAE - Great Energy Predictor III”: Bronze Medal 🥉\nSignate Student Cup (2020): 10th place, Gold Medal 🥇\nSignate Internship Competition (2020): 25th place, Silver Medal 🥈\nCode to Japan December 2020, AI competition: 13th place\nShopee Code League 2021: student category top 30\nTokyo Institute of Technology ExS Challenge Pitch Award: Group “Unsolved”\nFun stuff\nOmniglot shooting game!\n[blog] [code] [demo (coming soon…)]\nAnimal Crossing: New Horizon (どうぶつの森) auto-draw! [blog] [code]\n\n\n\n",
+      "last_modified": "2026-12-18T00:44:18+09:00"
     }
   ],
   "collections": ["posts/posts.json"]
